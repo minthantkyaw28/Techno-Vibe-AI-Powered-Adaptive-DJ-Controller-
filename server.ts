@@ -36,4 +36,3 @@ async function startServer() {
 }
 
 startServer();
-// chore: note 2026-12-04T17:53:24
